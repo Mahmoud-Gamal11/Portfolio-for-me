@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud's Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- <div class="logo">Mahmoud G. Hussien</div> -->
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+            <ul>
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#skills"><i class="fas fa-tools"></i> Skills</a></li>
+                <li><a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home">
+        <canvas class="canvas-container" id="home-canvas"></canvas>
+        <div class="container">
+            <h1 id="welcome-text"></h1>
+            <p>I'm Mahmoud G. Hussien, a passionate Frontend Developer crafting immersive and responsive web experiences.</p>
+        </div>
+    </section>
+    <section id="about">
+        <canvas class="canvas-container" id="about-canvas"></canvas>
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <img src="images/photo_2025-08-02_18-32-03.jpg" alt="Mahmoud G. Hussien" class="profile">
+            <div class="name">Mahmoud G. Hussien</div>
+            <div class="title" id="frontend-text"></div>
+            <p>I'm a Frontend Developer specializing in creating user-friendly, visually stunning web applications. My expertise lies in building clean, efficient, and responsive interfaces using cutting-edge web technologies.</p>
+            <a href="mahmoud-gamal-cv.pdf" class="cv-link" download>Download My CV</a>
+        </div>
+    </section>
+    <section id="skills">
+        <canvas class="canvas-container" id="skills-canvas"></canvas>
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <p>HTML5</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <p>CSS3</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <p>React</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <p>Git</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <p>Responsive Design</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-bootstrap"></i>
+                    <p>Bootstrap</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <p>Tailwind CSS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <p>UI/UX Design</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js-square"></i>
+                    <p>TypeScript</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <canvas class="canvas-container" id="projects-canvas"></canvas>
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Login & Register Page</h3>
+                    <p>A sleek and modern login/register interface with smooth animations and validation, built with HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="project-card">
+                    <h3>E-Commerce Website</h3>
+                    <p>A responsive e-commerce platform with product listings and a shopping cart, developed using React and Tailwind CSS.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>This portfolio showcasing my skills and projects with scroll animations, built with HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Weather Dashboard</h3>
+                    <p>An interactive weather app providing real-time forecasts with a clean UI, built with JavaScript, CSS, and integrated with a weather API.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Dashbord App</h3>
+                    <p>A dynamic task manager with drag-and-drop functionality and local storage, developed using React and TypeScript.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Calculator</h3>
+                    <p>A fun, responsive quiz application with scoring and timer features, crafted with HTML, CSS, and JavaScript.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- <section id="contact">
+        <canvas class="canvas-container" id="contact-canvas"></canvas>
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div style="max-width: 700px;">
+                <p>I'm Mahmoud G. Hussien, a Frontend Developer passionate about creating seamless web experiences. Based in [Your City], I'm always open to new opportunities and collaborations.</p>
+                <p>Let's connect! Reach out to me via:</p>
+                <div>
+                    <a href="mailto:mahmoudgamal2662005@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+                    <a href="https://github.com/Mahmoud-Gamal11"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/mahmoud-g-hussien-b98623378"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <script src="script.js"></script>
+</body>
+</html>
